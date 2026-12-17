@@ -24,5 +24,6 @@ Notas
 - Los colores no cambian solos: en tu PC original los genera un script del tema al cambiar el fondo.
 
 Imágenes del logo
-- Este repo NO incluye imágenes. Copia tus PNG a `~/.config/fastfetch/logos-alineados/`
-  (recomendado) y el saludo mostrará uno al azar. Sin imágenes, fastfetch sale sin logo.
+- Incluye dos stickers de un personaje de anime como logo de fastfetch. El arte pertenece a su
+  creador/a (la marca de agua es suya): se incluye solo como ejemplo de decoración personal.
+- Para usar las tuyas, pon tus PNG en `~/.config/fastfetch/logos-alineados/`; se elige una al azar.
