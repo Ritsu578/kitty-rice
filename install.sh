@@ -7,7 +7,7 @@ CFG="${XDG_CONFIG_HOME:-$HOME/.config}"
 BK="$CFG/rice-backup-$(date +%Y%m%d-%H%M%S)"
 
 for cmd in kitty fastfetch fish; do
-    command -v "$cmd" >/dev/null 2>&1 || echo "AVISO: no tienes '$cmd' instalado (mira el README)."
+    command -v "$cmd" >/dev/null 2>&1 || echo "AVISO: no tienes '$cmd' instalado."
 done
 fc-list 2>/dev/null | grep -qi "nerd" || echo "AVISO: no veo ninguna fuente Nerd Font (los iconos saldran como cuadros)."
 
