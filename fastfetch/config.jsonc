@@ -1,0 +1,30 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/fastfetch/logos-alineados/*.png",
+    "height": 14,
+    "padding": { "left": 3, "right": 3 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "cyan", "separator": "blue" }
+  },
+  "modules": [
+    { "type": "custom", "format": "╭────────── Hardware Information ──────────╮", "outputColor": "separator" },
+    { "type": "host", "key": " ", "format": "{name}{?version} ({version}){?}" },
+    { "type": "cpu", "key": " ", "format": "{name}{?freq-max} {freq-max}{?}" },
+    { "type": "gpu", "key": " 󰢮", "format": "{name}{?frequency}  {frequency}{?}" },
+    { "type": "disk", "key": " 󰋊", "folders": "/", "format": "/  {size-used} / {size-total} ({size-percentage})" },
+    { "type": "display", "key": " 󰍹", "format": "{width}×{height}{?inch}  {inch}″{?}{?refresh-rate}  {refresh-rate} Hz{?}" },
+    { "type": "memory", "key": " ", "format": "{used} / {total} ({percentage})" },
+
+    { "type": "custom", "format": "├────────── Software Information ──────────┤", "outputColor": "separator" },
+    { "type": "os", "key": " ", "format": "{pretty-name} {arch}" },
+    { "type": "kernel", "key": " ", "format": "{sysname} {release}" },
+    { "type": "wm", "key": " ", "format": "{pretty-name}{?version} {version}{?}" },
+    { "type": "shell", "key": " ", "format": "{pretty-name}{?version} {version}{?}" },
+
+    { "type": "custom", "format": "╰──────────────────────────────────────────╯", "outputColor": "separator" },
+    { "type": "colors", "symbol": "circle", "paddingLeft": 2, "block": { "width": 1 } }
+  ]
+}
