@@ -24,6 +24,6 @@ Notas
 - Los colores no cambian solos: en tu PC original los genera un script del tema al cambiar el fondo.
 
 Imágenes del logo
-- Incluye dos stickers de un personaje de anime como logo de fastfetch. El arte pertenece a su
+- Incluye 11 stickers de personajes de anime, con fondo transparente, como logo de fastfetch. El arte pertenece a su
   creador/a (la marca de agua es suya): se incluye solo como ejemplo de decoración personal.
 - Para usar las tuyas, pon tus PNG en `~/.config/fastfetch/logos-alineados/`; se elige una al azar.
